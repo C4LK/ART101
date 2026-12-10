@@ -1,15 +1,33 @@
 let environmentTitle = "The Wilderness";
 
-let environmenentElements = ["jackie's heart necklace", "wilderness symbol"]
+let environmenentElements = ["wilderness symbol"]
 
-let buttonCreature= {
-    name: ["shauna", "natalie", "lottie", "taissa", "misty"],
-    type: "character",
-    mood: "foreboding",
-};
 
+let character = ["Shauna", "Natalie", "Lottie", "Taissa", "Misty"];
+let count = 0;
+let queenCount = 0;
+let outputText = "";
 
 $("#needy-button").click(function () {
-    let message = "<p>I am " + buttonCreature.name + ".</p>";
-    $("#output").html(message);
+
+  count = count + 1;
+
+  console.log(count);
+  console.log(character[queenCount]);
+
+  outputText = "The Antler Queen is... " + character[queenCount] + ".";
+  $("#output").html(outputText);
+
+  if (character[queenCount] === "Shauna") {
+    $("body").addClass("shauna-tint");
+    $(".antlerqueen").attr("src", "images/shauna shipman.jpeg");
+  } else {
+    $("body").removeClass("shauna-tint");
+    $(".antlerqueen").attr("src", "images/antlerqueen.jpg");
+  }
+
+  queenCount = queenCount + 1;
+
+  if (queenCount >= 5) { queenCount = 0; }
+
 });
