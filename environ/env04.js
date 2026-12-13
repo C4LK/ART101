@@ -17,19 +17,32 @@ $("#needy-button").click(function () {
 
   outputText = "The Antler Queen is... " + character[queenCount] + ".";
   $("#output").html(outputText);
-
+  
   if (character[queenCount] === "Shauna") {
-    $("body").addClass("shauna-tint");
-    $(".antlerqueen").attr("src", "images/shauna shipman.jpeg");
-  } else {
-    $("body").removeClass("shauna-tint");
-    $(".antlerqueen").attr("src", "images/antlerqueen.jpg");
-  }
 
+  $(".antlerqueen").attr("src", "images/shauna shipman.jpeg");
+
+} else if (character[queenCount] === "Natalie") {
+
+  $(".antlerqueen").attr("src", "images/natalie.jpeg");
+} else if (character[queenCount] === "Lottie") {
+  
+  $(".antlerqueen").attr("src", "images/lottie.jpeg");
+} else if (character[queenCount] === "Taissa") {
+  
+  $(".antlerqueen").attr("src", "images/taissa.jpeg");
+} else if (character[queenCount] === "Misty") {
+ 
+  $(".antlerqueen").attr("src", "images/misty.jpeg");
+} else {
+  
+  $(".antlerqueen").attr("src", "images/antlerqueen.jpg");
+}
+
+  
   queenCount = queenCount + 1;
 
   if (queenCount >= 5) { queenCount = 0; }
-
 });
 $(".tree-symbol").mouseenter(function () {
   $("#secret-message").text("It doesn't want you to leave...");

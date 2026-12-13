@@ -25,12 +25,13 @@ body {
   right: 1.3vw;              
   width: 3.5vw;              
   transform: translate(-50%, -50%);
-  opacity: 0.4;               
+  opacity: 0.4;    
+  pointer-events: auto;     
 }
 
 #secret-message {              
   position: fixed;
-  top: 70vh;                    
+  top: 61vh;                    
   right: 1.3vw;
   color: rgb(171, 151, 92);
   background-color: rgba(15, 18, 20, 0.85);
@@ -40,6 +41,10 @@ body {
   font-size: 14px;
   letter-spacing: 0.5px;
   z-index: 4;
+}
+
+#secret-message:empty { 
+  display: none;
 }
 
 h1 {
@@ -81,4 +86,8 @@ h1 {
   padding: 18px 28px;
   border-radius: 10px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+
+#output:empty {
+  display:none;
 }

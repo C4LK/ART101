@@ -19,10 +19,9 @@ $("#needy-button").click(function () {
   $("#output").html(outputText);
 
   if (character[queenCount] === "Shauna") {
-    $("body").addClass("shauna-tint");
     $(".antlerqueen").attr("src", "images/shauna shipman.jpeg");
   } else {
-    $("body").removeClass("shauna-tint");
+
     $(".antlerqueen").attr("src", "images/antlerqueen.jpg");
   }
 
