@@ -4,7 +4,7 @@ let count = 0;
 let buttonCreature = {
     name: "Layla",
     species: "dog",
-    favoriteFood: "dried_pig_ears",
+    favoriteFood: "dried pig ears",
     moods: ["sleepy", "moody", "excited", "dramatic", "playful", "confused"]
 };
 
@@ -28,3 +28,5 @@ $("#needy-button").click(function () {
     console.log(currentMood);
 
 });
+
+

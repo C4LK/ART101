@@ -44,6 +44,7 @@ $("#needy-button").click(function () {
 
   if (queenCount >= 5) { queenCount = 0; }
 });
+
 $(".tree-symbol").mouseenter(function () {
   $("#secret-message").text("It doesn't want you to leave...");
 });
